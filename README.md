@@ -45,4 +45,4 @@ Non sono copiate qui: la pagina le carica da Deezer (copertine) e da Wikipedia (
 
 ## Fonti
 
-I dati vengono soprattutto da Wikipedia (testi con licenza CC BY-SA 4.0), e poi da Discogs, dal catalogo SBN e da MusicBrainz. Molte sigle dei cartoni, dei telefilm e dei programmi per ragazzi vengono dalla [Tana delle Sigle](https://tds.sigletv.net/), citata con un link in ogni scheda che ne riprende i crediti. L'archivio non è completo: «non trovato» indica un dato cercato senza risultato.
+I dati vengono soprattutto da Wikipedia (testi con licenza CC BY-SA 4.0), e poi da Discogs, dal catalogo SBN, da MusicBrainz e dai crediti che le etichette pubblicano su YouTube. Molte sigle dei cartoni, dei telefilm e dei programmi per ragazzi vengono dalla [Tana delle Sigle](https://tds.sigletv.net/), citata con un link in ogni scheda che ne riprende i crediti. L'archivio non è completo: «non trovato» indica un dato cercato senza risultato.
