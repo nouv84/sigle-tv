@@ -47,10 +47,10 @@ h1{font-size:clamp(32px,4.800vw,54px);line-height:1.05;margin:10px 0 8px;color:#
 #chip{background:#ffe14a;color:#15131c}#n{margin:0 auto 0 0;font-size:20px;color:#5dff8a}
 ul{list-style:none;margin:0;padding:0}
 #list>li{border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) 48px;align-items:start}
-summary{display:grid;grid-template-columns:8px 50px minmax(0,1.400fr) minmax(0,1fr);gap:2px 14px;padding:12px 0;cursor:pointer;list-style:none;align-items:baseline}
+summary{display:grid;grid-template-columns:8px 52px minmax(0,1.400fr) minmax(0,1fr);gap:2px 14px;padding:12px 0;cursor:pointer;list-style:none;align-items:start}
 summary::-webkit-details-marker{display:none}
 summary i{width:8px;height:100%;background:var(--c);filter:brightness(1.300);grid-row:1/3}
-summary .y{font-size:20px;color:#5de3ff;grid-row:1/3}summary strong{display:block;font-size:18px;line-height:1.25}
+summary .y{line-height:1.15;font-size:20px;color:#5de3ff;grid-row:1/3}summary strong{display:block;font-size:18px;line-height:1.25}
 summary small,.q{font-size:14px;color:var(--soft)}.q{grid-column:3/5}.q:empty{display:none}
 summary:hover strong{text-decoration:underline}
 .star{border:0;background:none;height:48px;width:48px;margin-top:2px}
@@ -61,6 +61,8 @@ dd button{border:0;background:none;padding:2px 0;margin-right:12px;text-decorati
 .go{display:flex;flex-wrap:wrap;gap:8px}
 .go a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:3px;background:#ffe14a;color:#15131c;font-weight:600;text-decoration:none}
 .go a+a{background:var(--field);color:var(--ink)}
+.im{display:block;width:52px;height:52px;object-fit:cover;border-radius:3px;margin:3px 0 4px;background:var(--field)}.pr{object-fit:contain;background:#e9ecf7}
+.figs{display:flex;flex-wrap:wrap;gap:14px;margin:0 0 16px}figure{margin:0;width:220px;max-width:calc(50% - 7px)}figure img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:3px;background:var(--field)}figure .pr{object-fit:contain;background:#e9ecf7}figcaption{font-size:14px;line-height:1.35;margin-top:6px;overflow-wrap:anywhere}figcaption a{color:var(--soft)}
 .warn{color:var(--hot);font-weight:600}
 #idx{columns:2 260px;column-gap:32px}#idx li{break-inside:avoid}
 #idx button{width:100%;min-height:44px;border:0;border-bottom:1px solid var(--line);background:none;padding:8px 0;display:flex;justify-content:space-between;gap:12px;text-align:left;font-weight:600}
@@ -87,11 +89,11 @@ h1{font-size:min(25px,6.6vw);margin:0 0 6px;white-space:nowrap}
 #opt{display:grid;grid-template-columns:auto auto minmax(0,1fr);margin:5px 0 4px}#opt>*{font-size:15px;padding:0 10px}
 #opt #n{grid-column:1/-1;order:9;margin:6px 0 2px;padding:0}#chip{grid-column:1/-1;order:8;text-align:left}
 #opt #kv{min-height:44px;border:0;border-radius:3px;background:var(--field);font-weight:600}
-summary{grid-template-columns:5px 42px minmax(0,1fr);gap:1px 11px;padding:13px 0}
+summary{grid-template-columns:5px 52px minmax(0,1fr);gap:1px 11px;padding:13px 0}
 summary i,summary .y{grid-row:1/3}summary>*{grid-column:3}summary i{grid-column:1}summary .y{grid-column:2;font-size:19px}
 summary strong{font-size:19px}summary small{font-size:16px;line-height:1.35;display:block}summary>span:nth-child(4){font-size:16px;line-height:1.4}
 .card{display:flex;flex-direction:column-reverse;padding:6px 0 22px;font-size:17px;margin-right:-48px}
-dl{display:block;margin:8px 0 0}dt{font-size:15px;margin-top:10px}dd{line-height:1.45}dd button{min-height:36px;padding:4px 0}
+dl{display:block;margin:8px 0 0}.figs{margin:16px 0 0}dt{font-size:15px;margin-top:10px}dd{line-height:1.45}dd button{min-height:36px;padding:4px 0}
 .go{display:grid;grid-template-columns:1fr 1fr}.go a{justify-content:center;min-height:50px}.go a:first-child{grid-column:1/-1}
 #idx{columns:1}#idx button{min-height:52px;font-size:17px;align-items:center}
 #more{width:100%;min-height:52px}
@@ -119,6 +121,7 @@ dl{display:block;margin:8px 0 0}dt{font-size:15px;margin-top:10px}dd{line-height
 <footer id="floor"><div>
 <div><h2 class="pt">I testi</h2><p>I testi delle canzoni sono protetti dal diritto d’autore, quindi qui non vengono riprodotti. «Trova il testo» apre la ricerca già pronta per quella sigla.</p></div>
 <div><h2 class="pt">Da dove vengono i dati</h2><p>Gran parte delle schede viene da <a href="https://it.wikipedia.org/wiki/Brani_musicali_di_Cristina_D%27Avena">Wikipedia</a> (licenza CC BY-SA) e dalle raccolte catalogate su <a href="https://musicbrainz.org">MusicBrainz</a>; 234 sono state ricontrollate una per una su <a href="https://www.discogs.com">Discogs</a>, sul <a href="https://opac.sbn.it">catalogo SBN</a> o sulle voci dei singoli dischi. Dove leggi «non trovato» il dato è stato cercato senza risultato; gli anni «non confermati» non hanno ancora una fonte.</p></div>
+<div><h2 class="pt">Le immagini</h2><p>Le copertine arrivano da <a href="https://www.deezer.com">Deezer</a>: sono quelle dell’album o della raccolta in cui si trova la sigla, non sempre del 45 giri originale. Le immagini dei programmi vengono da Wikipedia. I diritti restano ai rispettivi titolari.</p></div>
 <div><h2 class="pt">Quanto è completo</h2><p>Non contiene tutte le sigle mai trasmesse. I cartoni Fininvest e Mediaset sono coperti a fondo; telefilm, soap e programmi sono una selezione. Per i telefilm e le soap stranieri trovi spesso il tema originale: dove la versione italiana era diversa, ed è documentata, c’è una scheda a parte. L’anno è quello della canzone o della prima edizione, non sempre della messa in onda in Italia.</p></div>
 </div></footer>
 <script>
@@ -139,14 +142,20 @@ const sito=u=>{const h=new URL(u).hostname.replace(/^www\./,'').toLowerCase();re
 const id=x=>norm(x.o||x.t+' '+(x.s||''));
 const base=()=>{const w=norm($('q').value).split(' ').filter(Boolean);
  return D.filter(x=>(!only||fav.has(x.id))&&w.every(k=>x.h.includes(k)))};
+const dz=(m,z)=>`https://cdn-images.dzcdn.net/images/cover/${m}/${z}x${z}-000000-80-0-0.jpg`;
+const img=(u,z,c,a='')=>`<img src="${esc(u)}" width="${z}" height="${z}" class="${c}" alt="${esc(a)}" loading="lazy" decoding="async" referrerpolicy="no-referrer">`;
+const mini=x=>x.ic&&(x.ic[3]||!x.ip)?img(dz(x.ic[0],120),52,'im'):x.ip?img(x.ip[0].replace('/330px-','/120px-'),52,'im pr'):'';
+const figs=x=>{const f=(i,h,t)=>`<figure>${i}<figcaption><a href="${esc(h)}" target="_blank" rel="noopener">${t}</a></figcaption></figure>`;
+ const a=(x.ic?f(img(dz(x.ic[0],500),220,'',`Copertina di ${x.ic[2]}`),'https://www.deezer.com/track/'+x.ic[1],`${esc(x.ic[2])}, su Deezer`):'')+(x.ip?f(img(x.ip[0],220,'pr',`Immagine di ${x.p||x.t}`),wp(x.ip[1]).split('|')[1],`${esc(x.p||x.t)}, da Wikipedia`):'');
+ return a&&`<div class="figs">${a}</div>`};
 const links=(k,a)=>a.map(n=>`<button data-v="${k}" data-k="${esc(n)}">${esc(n)}</button>`).join('');
 function card(x){
  const e=encodeURIComponent,who=(x.si||[])[0]||'',q=x.t+' '+who,strum=x.l==='Strumentale'||x.l==='Vocalizzi';
  const src=x.f==='r'?x.w.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${sito(u)}</a>`).join(', ')+(x.v?'. <span class="warn">Da ricontrollare su Discogs</span>':''):x.f==='w'?(([a,b])=>`<a href="${b}">${a}</a>`)((SRC[x.u]||wp(x.u)).split('|')):x.f==='b'?'Titolo e interprete da raccolte su MusicBrainz. <span class="warn">Altri dati da verificare</span>':'<span class="warn">Da verificare</span>';
  const r=(a,b)=>b?`<dt>${a}</dt><dd>${b}</dd>`:'';
- return `<div class="card"><dl>${r('Programma',x.p&&links('programmi',[x.p]))}${r('Cantata da',x.si?.length?links('cantanti',x.si):esc(x.s||''))}${x.j?r('Testo e musica',esc(x.j)+'<br><small class="q">'+(/[,]| e /.test(x.j)?'Firma congiunta: la fonte non distingue i ruoli':'La fonte non distingue tra testo e musica')+'</small>'):r('Testo di',esc(x.l||'Non indicato'))+r('Musica di',esc(x.m||'Non indicato'))}${r('Arrangiamento',x.r&&esc(x.r))}${r('Autori',x.au&&links('autori',x.au))}${r('Anno',x.y&&links('anni',[x.y]))}${r('Anno del disco',x.d&&esc(x.d))}${r('Disco',x.a&&esc(x.a))}${r('Note',x.k&&esc(x.k))}${r('Fonte',src)}</dl>
+ return `<div class="card"><dl>${r('Programma',x.p&&links('programmi',[x.p]))}${r('Cantata da',x.si?.length?links('cantanti',x.si):esc(x.s||''))}${x.j?r('Testo e musica',esc(x.j)+'<br><small class="q">'+(/[,]| e /.test(x.j)?'Firma congiunta: la fonte non distingue i ruoli':'La fonte non distingue tra testo e musica')+'</small>'):r('Testo di',esc(x.l||'Non indicato'))+r('Musica di',esc(x.m||'Non indicato'))}${r('Arrangiamento',x.r&&esc(x.r))}${r('Autori',x.au&&links('autori',x.au))}${r('Anno',x.y&&links('anni',[x.y]))}${r('Anno del disco',x.d&&esc(x.d))}${r('Disco',x.a&&esc(x.a))}${r('Note',x.k&&esc(x.k))}${r('Fonte',src)}</dl>${figs(x)}
  <div class="go"><a href="https://www.youtube.com/results?search_query=${e(q+' sigla')}" target="_blank" rel="noopener">Ascolta su YouTube</a>${strum?'':`<a href="https://www.google.com/search?q=${e('"'+x.t+'" '+who+' testo sigla')}" target="_blank" rel="noopener">Trova il testo</a><a href="https://genius.com/search?q=${e(q)}" target="_blank" rel="noopener">Cerca su Genius</a>`}</div></div>`}
-const li=x=>`<li><details data-i="${x.i}"><summary><i class="${bar(x.c)}"></i><span class="y pt">${x.y||'–'}</span><span><strong>${esc(x.t)}</strong>${x.p&&norm(x.p)!==norm(x.t)?`<small>${esc(x.p)}</small>`:''}</span><span>${esc(x.s||'')}</span><span class="q">${esc((x.au||[]).join(', '))}</span></summary></details><button class="star" data-s="${x.i}" aria-pressed="${fav.has(x.id)}" aria-label="Preferita: ${esc(x.t)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L12 17.2 6.4 20.3 7.600 14 3 9.600l6.300-.8z"/></svg></button></li>`;
+const li=x=>`<li><details data-i="${x.i}"><summary><i class="${bar(x.c)}"></i><span class="y pt">${mini(x)}${x.y||(x.ic||x.ip?'':'–')}</span><span><strong>${esc(x.t)}</strong>${x.p&&norm(x.p)!==norm(x.t)?`<small>${esc(x.p)}</small>`:''}</span><span>${esc(x.s||'')}</span><span class="q">${esc((x.au||[]).join(', '))}</span></summary></details><button class="star" data-s="${x.i}" aria-pressed="${fav.has(x.id)}" aria-label="Preferita: ${esc(x.t)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L12 17.2 6.4 20.3 7.600 14 3 9.600l6.300-.8z"/></svg></button></li>`;
 function draw(){
  const B=base(),P=pick?B.filter(x=>KEY[pick[0]](x).some(k=>String(k)===pick[1])):B;
  $('bars').innerHTML=CAT.map(([c,l],i)=>`<button class="b${i}" data-c="${c}" aria-pressed="${c===cat}"><span>${l}</span><span>${P.filter(x=>!c||x.c===c).length}</span></button>`).join('');
@@ -186,6 +195,7 @@ document.addEventListener('click',e=>{
  else if(b.id==='more'){max+=60;draw()}
 });
 $('list').addEventListener('toggle',e=>{const d=e.target;if(d.open&&!d.querySelector('.card'))d.insertAdjacentHTML('beforeend',card(D[d.dataset.i]));if(d.open)$('tape').textContent=D[d.dataset.i].t},true);
+document.addEventListener('error',e=>{if(e.target.tagName==='IMG')(e.target.closest('figure')||e.target).remove()},true);
 $('q').addEventListener('input',()=>{max=60;draw()});$('sort').addEventListener('change',draw);
 addEventListener('hashchange',route);
 const posto=()=>{if(mq.matches){if(!$('off').hidden)$('pw').click();$('nav').after($('bars'));$('fav').after($('kv'))}else{$('led').after($('bars'));$('knobs').append($('kv'))}};

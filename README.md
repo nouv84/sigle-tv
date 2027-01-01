@@ -34,8 +34,14 @@ Poi apri http://localhost:8000.
 | `a`, `d` | disco, anno del disco |
 | `k` | note |
 | `c` | categoria: `c` cartoni, `t` telefilm e fiction, `v` varietà, `s` soap, `r` ragazzi ed eventi |
+| `ic` | copertina su Deezer: immagine, brano, album |
+| `ip` | immagine del programma e voce di Wikipedia |
 | `f`, `u`, `w` | fonte della scheda |
 | `o` | titolo precedente, per non perdere le preferite |
+
+## Immagini
+
+Non sono copiate qui: la pagina le carica da Deezer (copertine) e da Wikipedia (programmi). I diritti restano ai titolari.
 
 ## Fonti
 
