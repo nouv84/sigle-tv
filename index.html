@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Archivio sigle TV italiane</title>
+<meta name="claude:search" content="Archivio consultabile delle sigle della televisione italiana: cartoni, telefilm, soap, varietà e TV dei ragazzi. Si cerca per titolo e si sfoglia per cantante, autore, anno o programma; ogni scheda riporta i crediti e i link per ascoltare la sigla e trovarne il testo. La pagina è un televisore a tubo anni Ottanta in plastica nera, con tasti dei canali e videoregistratore, e l’archivio scorre sullo schermo. Catalogo, database, discografia di sigle TV.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Red+Hat+Text:wght@400;600&display=swap">
+<style>
+body{color-scheme:dark;--bg:#0b1030;--ink:#f4f6ff;--soft:#a9b4e6;--line:#2c3670;--field:#1b2456;--hot:#ffe14a;margin:0;color:var(--ink);font:16px/1.5 "Red Hat Text",system-ui,sans-serif;overflow-x:clip;min-height:100vh;
+background:#8fd9cf url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22320%22 height=%22320%22%3E%3Crect width=%22320%22 height=%22320%22 fill=%22%238fd9cf%22/%3E%3Cpath d=%22M30 60l22-26 22 26 22-26 22 26%22 fill=%22none%22 stroke=%22%2317161c%22 stroke-width=%227%22/%3E%3Ccircle cx=%22232%22 cy=%2258%22 r=%2234%22 fill=%22%23ff7fa8%22/%3E%3Cpath d=%22M150 120l62 22-46 44z%22 fill=%22%23ffd93b%22/%3E%3Cpath d=%22M22 180h74v20H22z%22 fill=%22%233a5be0%22 transform=%22rotate%28-28 59 190%29%22/%3E%3Cpath d=%22M250 190a34 34 0 0 1 0 68z%22 fill=%22%2317161c%22/%3E%3Cpath d=%22M120 270c14-26 28 26 42 0s28 26 42 0%22 fill=%22none%22 stroke=%22%23f04a3a%22 stroke-width=%229%22 stroke-linecap=%22round%22/%3E%3Cg fill=%22%2317161c%22%3E%3Ccircle cx=%2240%22 cy=%22262%22 r=%225%22/%3E%3Ccircle cx=%2262%22 cy=%22262%22 r=%225%22/%3E%3Ccircle cx=%2240%22 cy=%22284%22 r=%225%22/%3E%3Ccircle cx=%2262%22 cy=%22284%22 r=%225%22/%3E%3Ccircle cx=%22292%22 cy=%22130%22 r=%225%22/%3E%3Ccircle cx=%22292%22 cy=%22152%22 r=%225%22/%3E%3C/g%3E%3C/svg%3E")}
+*{box-sizing:border-box;min-width:0}
+.pt{font-family:"DotGothic16","VT323",ui-monospace,monospace;font-weight:400}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid #ffe14a;outline-offset:2px}
+#room{max-width:1320px;margin:auto;padding:clamp(18px,3vw,40px) max(2vw,8px) 34px;position:relative}
+#set{position:relative;border-radius:10px 10px 6px 6px;padding:clamp(8px,1.300vw,18px);display:grid;grid-template-columns:minmax(0,1fr) 208px;gap:clamp(8px,1.300vw,18px);
+background:linear-gradient(#35343a,#1d1c21);box-shadow:inset 0 2px 0 #6a6872,inset 0 -6px 0 #0e0d11,0 0 0 2px #0e0d11}
+#bez{background:#111014;border-radius:8px;padding:clamp(10px,1.800vw,24px);box-shadow:inset 0 0 0 2px #3d3b42,inset 0 8px 18px #000}
+#scr{position:relative;height:min(74vh,780px);border-radius:16px/12px;overflow:hidden;background:var(--bg);box-shadow:0 0 0 3px #000}
+#view{height:100%;overflow-y:auto;overscroll-behavior:contain;padding:clamp(18px,2.400vw,32px) clamp(14px,2.400vw,34px);scrollbar-color:#4a58a8 transparent}
+#scr::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:radial-gradient(ellipse at 24% 8%,#ffffff24,#fff0 38%),repeating-linear-gradient(#0000 0 2px,#0000002b 2px 4px);box-shadow:inset 0 0 70px #000a}
+#osd{display:flex;justify-content:space-between;gap:12px;color:#5dff8a;font-size:20px;line-height:1.2}
+h1{font-size:clamp(32px,4.800vw,54px);line-height:1.05;margin:10px 0 8px;color:#ffe14a;text-wrap:balance}
+#view>header p{margin:0 0 18px;max-width:62ch}
+#off{position:absolute;inset:0;background:#050507;display:grid;place-items:center;z-index:2;color:#8d8a96}
+#off::before{content:"";width:60%;height:3px;background:#fff;border-radius:50%;animation:off .5s forwards}
+@keyframes off{to{width:0;opacity:0}}
+#pan{background:linear-gradient(90deg,#b9bcc2,#d9dbdf);border-radius:5px;padding:16px 14px;display:flex;flex-direction:column;gap:14px;color:#1d1b20;box-shadow:inset 0 0 0 1px #84878f}
+#led{background:#04140a;color:#4dff8a;border-radius:3px;text-align:center;font-size:38px;line-height:1.35;box-shadow:inset 0 2px 6px #000}
+#bars{display:grid;gap:7px}
+#bars button{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:9px;align-items:center;min-height:46px;padding:5px 10px 5px 8px;text-align:left;border:0;border-radius:2px;background:#2b2a30;color:#fff;font-weight:600;font-size:14px;line-height:1.15;box-shadow:0 3px 0 #0c0b0f}
+#bars button::before{content:"";height:26px;border-radius:1px;background:var(--c)}
+#bars [aria-pressed=true]{transform:translateY(3px);box-shadow:none;background:#0b0a0e;outline:2px solid #4dff8a;outline-offset:-2px}
+#knobs{display:grid;grid-template-columns:1fr 1fr;gap:8px}#knobs button{min-height:46px;border:0;border-radius:2px;background:#f4f5f6;color:#1d1b20;font-size:14px;font-weight:600;box-shadow:0 3px 0 #84878f}#knobs button:active{transform:translateY(3px);box-shadow:none}
+#gr{flex:1;min-height:30px;border-radius:6px;background:radial-gradient(circle,#2b2a30 0 2px,#0000 2.500px) 0 0/9px 9px}
+#pw{min-height:46px;border:0;border-radius:2px;background:#d42a1c;color:#fff;font-weight:600;box-shadow:0 3px 0 #7c130a}
+#vcr{margin:0 auto;width:92%;background:linear-gradient(#3b3a41,#19181c);border-radius:0 0 6px 6px;box-shadow:inset 0 10px 0 -4px #0e0d11,0 0 0 2px #0e0d11;padding:20px clamp(12px,2vw,26px) 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;color:#c9cbd1;font-size:14px}
+#vcr>div{background:#0a090c;border:2px solid #55535c;border-radius:3px;min-height:50px;padding:6px 14px;display:flex;align-items:center}#vcr>div span{background:#f2efe6;color:#1d1b20;padding:3px 14px;border-left:14px solid #ff7fa8;border-right:14px solid #3a5be0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}#vclk{color:#4dff8a;font-size:32px;line-height:1}
+#floor{background:#17161c;color:#fff;border-top:10px solid #ff7fa8;padding:34px max(4vw,16px)}
+#floor>div{max-width:1240px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:28px}#floor h2{font-size:24px;line-height:1.2;margin:0 0 6px;color:#ffd93b}#floor p{margin:0;max-width:60ch}#floor a{color:#fff}
+.b0{--c:#77727f}.b1{--c:#e8b900}.b2{--c:#16aecb}.b3{--c:#23a852}.b4{--c:#d3264f}.b5{--c:#3f4de0}
+#tools{display:grid;gap:12px;margin-bottom:8px}
+#q{width:100%;height:50px;padding:0 14px;font-size:18px;border:2px solid #5dff8a;border-radius:3px;background:#070b24}#q::placeholder{color:var(--soft);opacity:1}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row button,.row select,#more{min-height:44px;padding:0 13px;border:0;border-radius:3px;background:var(--field);font-weight:600}
+.row [aria-current=page]{background:#16aecb;color:#04121a}.row [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#chip{background:#ffe14a;color:#15131c}#n{margin:0 auto 0 0;font-size:20px;color:#5dff8a}
+ul{list-style:none;margin:0;padding:0}
+#list>li{border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) 48px;align-items:start}
+summary{display:grid;grid-template-columns:8px 50px minmax(0,1.400fr) minmax(0,1fr);gap:2px 14px;padding:12px 0;cursor:pointer;list-style:none;align-items:baseline}
+summary::-webkit-details-marker{display:none}
+summary i{width:8px;height:100%;background:var(--c);filter:brightness(1.300);grid-row:1/3}
+summary .y{font-size:20px;color:#5de3ff;grid-row:1/3}summary strong{display:block;font-size:18px;line-height:1.25}
+summary small,.q{font-size:14px;color:var(--soft)}.q{grid-column:3/5}.q:empty{display:none}
+summary:hover strong{text-decoration:underline}
+.star{border:0;background:none;height:48px;width:48px;margin-top:2px}
+.star svg{width:22px;fill:none;stroke:var(--soft);stroke-width:2;vertical-align:middle}.star[aria-pressed=true] svg{fill:#ffe14a;stroke:#ffe14a}
+.card{padding:4px 0 22px 86px}
+dl{display:grid;grid-template-columns:130px minmax(0,1fr);gap:5px 14px;margin:0 0 14px}dt{color:var(--soft)}dd{margin:0}dd a{color:inherit}
+dd button{border:0;background:none;padding:2px 0;margin-right:12px;text-decoration:underline;text-underline-offset:3px;font-weight:600;text-align:left}
+.go{display:flex;flex-wrap:wrap;gap:8px}
+.go a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:3px;background:#ffe14a;color:#15131c;font-weight:600;text-decoration:none}
+.go a+a{background:var(--field);color:var(--ink)}
+.warn{color:var(--hot);font-weight:600}
+#idx{columns:2 260px;column-gap:32px}#idx li{break-inside:avoid}
+#idx button{width:100%;min-height:44px;border:0;border-bottom:1px solid var(--line);background:none;padding:8px 0;display:flex;justify-content:space-between;gap:12px;text-align:left;font-weight:600}
+#idx button:hover{color:var(--hot)}#idx span{font-weight:400;color:#5de3ff}
+#more{display:block;margin:22px auto 8px;background:#ffe14a;color:#15131c}
+[hidden]{display:none!important}
+@media(max-width:860px){#set{grid-template-columns:minmax(0,1fr)}#bez{padding:8px}#scr{height:68vh}
+#pan{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:10px;padding:12px;align-items:center}#led{order:1;font-size:30px}#knobs{order:2}#pw{order:3}#bars{order:4;grid-column:1/4;grid-template-columns:repeat(2,minmax(0,1fr))}#gr{display:none}}
+@media(max-width:600px){summary{grid-template-columns:8px 42px minmax(0,1fr);gap:2px 10px}summary i,summary .y{grid-row:1/4}summary>*{grid-column:3}summary i{grid-column:1}summary .y{grid-column:2}.card{padding-left:0}dl{grid-template-columns:96px minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation-duration:.01s!important}}
+</style></head><body>
+<div id="room">
+<div id="set"><div id="bez"><div id="scr"><div id="view" tabindex="-1">
+<header><div id="osd" class="pt"><span id="ch"></span><span id="clk"></span></div><h1 class="pt">Archivio sigle TV italiane</h1>
+<p>Chi la cantava? Chi l’ha scritta? Cerca una sigla, oppure sfoglia per cantante, autore, anno e programma. Da ogni scheda arrivi all’ascolto e al testo.</p></header>
+<div id="tools">
+<input id="q" type="search" placeholder="Titolo, programma, cantante, autore" aria-label="Cerca nell’archivio" autocomplete="off">
+<nav class="row" aria-label="Sfoglia" id="nav"></nav>
+<div class="row"><p id="n" class="pt" role="status">Carico l’archivio…</p>
+<button id="chip" hidden></button><button id="fav" aria-pressed="false">Solo preferite</button>
+<select id="sort" aria-label="Ordina"><option value="y">Dalla più vecchia</option><option value="-y">Dalla più recente</option><option value="t">Titolo A–Z</option></select></div>
+</div>
+<main><ul id="list"></ul><ul id="idx" hidden></ul><button id="more" hidden>Mostra altre</button></main>
+</div><div id="off" hidden></div></div></div>
+<div id="pan"><div id="led" class="pt" aria-hidden="true">1</div>
+<div id="bars" role="group" aria-label="Canali"></div>
+<div id="knobs"><button id="kc">Canale +</button><button id="kv">A caso</button></div>
+<div id="gr"></div><button id="pw" aria-pressed="true">Spegni</button></div>
+</div><div id="vcr"><div><span id="tape">Archivio sigle TV</span></div><b id="vclk" class="pt" aria-hidden="true">00:00</b></div></div>
+<footer id="floor"><div>
+<div><h2 class="pt">I testi</h2><p>I testi delle canzoni sono protetti dal diritto d’autore, quindi qui non vengono riprodotti. «Trova il testo» apre la ricerca già pronta per quella sigla.</p></div>
+<div><h2 class="pt">Da dove vengono i dati</h2><p>Gran parte delle schede viene da <a href="https://it.wikipedia.org/wiki/Brani_musicali_di_Cristina_D%27Avena">Wikipedia</a> (licenza CC BY-SA) e dalle raccolte catalogate su <a href="https://musicbrainz.org">MusicBrainz</a>; 234 sono state ricontrollate una per una su <a href="https://www.discogs.com">Discogs</a>, sul <a href="https://opac.sbn.it">catalogo SBN</a> o sulle voci dei singoli dischi. Dove leggi «non trovato» il dato è stato cercato senza risultato; gli anni «non confermati» non hanno ancora una fonte.</p></div>
+<div><h2 class="pt">Quanto è completo</h2><p>Non contiene tutte le sigle mai trasmesse. I cartoni Fininvest e Mediaset sono coperti a fondo; telefilm, soap e programmi sono una selezione. Per i telefilm e le soap stranieri trovi spesso il tema originale: dove la versione italiana era diversa, ed è documentata, c’è una scheda a parte. L’anno è quello della canzone o della prima edizione, non sempre della messa in onda in Italia.</p></div>
+</div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const CAT=[['','Tutte'],['c','Cartoni'],['t','Telefilm e fiction'],['v','Varietà e programmi'],['s','Soap e telenovele'],['r','Ragazzi ed eventi']];
+const bar=c=>'b'+CAT.findIndex(x=>x[0]===c);
+const VIEW=[['sigle','Tutte le sigle'],['cantanti','Per cantante'],['autori','Per autore'],['anni','Per anno'],['programmi','Per programma']];
+const KEY={cantanti:x=>x.si||[],autori:x=>x.au||[],anni:x=>[x.y||'Anno non indicato'],programmi:x=>x.p?[x.p]:[]};
+const SRC={c:"Wikipedia|https://it.wikipedia.org/wiki/Brani_musicali_di_Cristina_D%27Avena",v:"Wikipedia|https://it.wikipedia.org/wiki/Brani_musicali_di_Giorgio_Vanni",s:"Wikipedia|https://it.wikipedia.org/wiki/Superobots"};
+const wp=u=>'Wikipedia'+(u[0]==='e'?' (in inglese)':'')+'|https://'+u.slice(0,2)+'.wikipedia.org/wiki/'+encodeURIComponent(u.slice(3).replace(/ /g,'_')).replace(/'/g,'%27');
+let D=[],cat='',view='sigle',pick=null,only=false,max=60,fav=new Set();
+try{fav=new Set(JSON.parse(localStorage.getItem('sigle-fav')||'[]'))}catch{}
+const sito=u=>{const h=new URL(u).hostname.replace(/^www\./,'').toLowerCase();return h.includes('discogs')?'Discogs':h==='en.wikipedia.org'||h==='wikipedia.com'?'Wikipedia (in inglese)':h.includes('wikipedia')?'Wikipedia':h.includes('sbn.it')?'Catalogo SBN':h.includes('imdb')?'IMDb':h};
+const id=x=>norm(x.o||x.t+' '+(x.s||''));
+const base=()=>{const w=norm($('q').value).split(' ').filter(Boolean);
+ return D.filter(x=>(!only||fav.has(x.id))&&w.every(k=>x.h.includes(k)))};
+const links=(k,a)=>a.map(n=>`<button data-v="${k}" data-k="${esc(n)}">${esc(n)}</button>`).join('');
+function card(x){
+ const e=encodeURIComponent,who=(x.si||[])[0]||'',q=x.t+' '+who,strum=x.l==='Strumentale'||x.l==='Vocalizzi';
+ const src=x.f==='r'?x.w.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${sito(u)}</a>`).join(', ')+(x.v?'. <span class="warn">Da ricontrollare su Discogs</span>':''):x.f==='w'?(([a,b])=>`<a href="${b}">${a}</a>`)((SRC[x.u]||wp(x.u)).split('|')):x.f==='b'?'Titolo e interprete da raccolte su MusicBrainz. <span class="warn">Altri dati da verificare</span>':'<span class="warn">Da verificare</span>';
+ const r=(a,b)=>b?`<dt>${a}</dt><dd>${b}</dd>`:'';
+ return `<div class="card"><dl>${r('Programma',x.p&&links('programmi',[x.p]))}${r('Cantata da',x.si?.length?links('cantanti',x.si):esc(x.s||''))}${x.j?r('Testo e musica',esc(x.j)+'<br><small class="q">'+(/[,]| e /.test(x.j)?'Firma congiunta: la fonte non distingue i ruoli':'La fonte non distingue tra testo e musica')+'</small>'):r('Testo di',esc(x.l||'Non indicato'))+r('Musica di',esc(x.m||'Non indicato'))}${r('Arrangiamento',x.r&&esc(x.r))}${r('Autori',x.au&&links('autori',x.au))}${r('Anno',x.y&&links('anni',[x.y]))}${r('Anno del disco',x.d&&esc(x.d))}${r('Disco',x.a&&esc(x.a))}${r('Note',x.k&&esc(x.k))}${r('Fonte',src)}</dl>
+ <div class="go"><a href="https://www.youtube.com/results?search_query=${e(q+' sigla')}" target="_blank" rel="noopener">Ascolta su YouTube</a>${strum?'':`<a href="https://www.google.com/search?q=${e('"'+x.t+'" '+who+' testo sigla')}" target="_blank" rel="noopener">Trova il testo</a><a href="https://genius.com/search?q=${e(q)}" target="_blank" rel="noopener">Cerca su Genius</a>`}</div></div>`}
+const li=x=>`<li><details data-i="${x.i}"><summary><i class="${bar(x.c)}"></i><span class="y pt">${x.y||'–'}</span><span><strong>${esc(x.t)}</strong>${x.p&&norm(x.p)!==norm(x.t)?`<small>${esc(x.p)}</small>`:''}</span><span>${esc(x.s||'')}</span><span class="q">${esc((x.au||[]).join(', '))}</span></summary></details><button class="star" data-s="${x.i}" aria-pressed="${fav.has(x.id)}" aria-label="Preferita: ${esc(x.t)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L12 17.2 6.4 20.3 7.600 14 3 9.600l6.300-.8z"/></svg></button></li>`;
+function draw(){
+ const B=base(),P=pick?B.filter(x=>KEY[pick[0]](x).some(k=>String(k)===pick[1])):B;
+ $('bars').innerHTML=CAT.map(([c,l],i)=>`<button class="b${i}" data-c="${c}" aria-pressed="${c===cat}"><span>${l}</span><span>${P.filter(x=>!c||x.c===c).length}</span></button>`).join('');
+ const ci=CAT.findIndex(x=>x[0]===cat);$('led').textContent=ci+1;$('ch').textContent='CH '+(ci+1)+' '+CAT[ci][1];
+ $('nav').innerHTML=VIEW.map(([v,l])=>`<button data-go="${v}"${v===view?' aria-current="page"':''}>${l}</button>`).join('');
+ let R=P.filter(x=>!cat||x.c===cat);const list=view==='sigle';
+ $('list').hidden=list?false:true;$('idx').hidden=list;$('sort').hidden=!list;
+ $('chip').hidden=!pick;if(pick)$('chip').textContent=pick[1]+' ×',$('chip').setAttribute('aria-label','Togli il filtro '+pick[1]);
+ $('fav').setAttribute('aria-pressed',only);
+ if(list){
+  const s=$('sort').value,t=(a,b)=>a.t.localeCompare(b.t,'it');
+  R.sort(s==='t'?t:(a,b)=>(!a.y-!b.y)||(s==='y'?a.y-b.y:b.y-a.y)||t(a,b));
+  $('n').textContent=R.length===1?'1 sigla':R.length+' sigle';
+  $('list').innerHTML=R.slice(0,max).map(li).join('')||`<li><p>${only&&!fav.size?'Non hai ancora preferite: tocca la stella accanto a una sigla.':'Nessuna sigla trovata. Prova una sola parola, o togli i filtri.'}</p></li>`;
+  $('more').hidden=R.length<=max;
+ }else{
+  const m=new Map();for(const x of R)for(const k of KEY[view](x))m.set(k,(m.get(k)||0)+1);
+  const a=[...m].sort(view==='anni'||view==='programmi'?(p,q)=>String(p[0]).localeCompare(String(q[0]),'it',{numeric:true}):(p,q)=>q[1]-p[1]||p[0].localeCompare(q[0],'it'));
+  $('n').textContent=a.length+' '+(a.length===1?{cantanti:'interprete',autori:'autore',anni:'anno',programmi:'programma'}:{cantanti:'interpreti',autori:'autori',anni:'anni',programmi:'programmi'})[view];
+  $('idx').innerHTML=a.map(([k,n])=>`<li><button data-v="${view}" data-k="${esc(k)}">${esc(k)}<span>${n}</span></button></li>`).join('');$('more').hidden=true;
+ }}
+function route(){const h=location.hash.slice(1);view=VIEW.some(v=>v[0]===h)?h:'sigle';if(view!=='sigle')pick=null;max=60;draw()}
+function go(v){if((location.hash.slice(1)||'sigle')===v)route();else location.hash=v}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if('c' in d){cat=d.c;max=60;draw();$('bars').querySelector(`[data-c="${d.c}"]`).focus()}
+ else if(d.go){pick=null;go(d.go)}
+ else if(d.v){pick=[d.v,d.k];$('q').value='';cat='';go('sigle');$('view').scrollTo(0,$('tools').offsetTop-20)}
+ else if(d.s){const x=D[d.s];fav.has(x.id)?fav.delete(x.id):fav.add(x.id);b.setAttribute('aria-pressed',fav.has(x.id));try{localStorage.setItem('sigle-fav',JSON.stringify([...fav]))}catch{}}
+ else if(b.id==='kc'){cat=CAT[(CAT.findIndex(x=>x[0]===cat)+1)%CAT.length][0];max=60;draw();$('view').scrollTo(0,0)}
+ else if(b.id==='kv'){const x=D[Math.floor(Math.random()*D.length)];if(!x)return;cat='';pick=null;only=false;$('q').value=x.t;if(view!=='sigle')history.replaceState(null,'','#sigle');route();
+  const d=document.querySelector(`details[data-i="${x.i}"]`);if(d){d.open=true;$('view').scrollTo(0,$('tools').offsetTop-20)}}
+ else if(b.id==='pw'){const off=$('off').hidden;$('off').hidden=!off;$('view').inert=off;b.textContent=off?'Accendi':'Spegni';b.setAttribute('aria-pressed',!off)}
+ else if(b.id==='chip'){pick=null;draw()}
+ else if(b.id==='fav'){only=!only;max=60;draw()}
+ else if(b.id==='more'){max+=60;draw()}
+});
+$('list').addEventListener('toggle',e=>{const d=e.target;if(d.open&&!d.querySelector('.card'))d.insertAdjacentHTML('beforeend',card(D[d.dataset.i]));if(d.open)$('tape').textContent=D[d.dataset.i].t},true);
+$('q').addEventListener('input',()=>{max=60;draw()});$('sort').addEventListener('change',draw);
+addEventListener('hashchange',route);
+const clk=()=>$('clk').textContent=$('vclk').textContent=new Date().toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'});clk();setInterval(clk,15000);
+fetch('sigle.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
+ D=j.map((x,i)=>({...x,i,id:id(x),h:norm([x.t,x.p,x.s,x.l,x.m,x.j,x.y,x.a,x.o,...(x.au||[])].filter(Boolean).join(' '))}));
+ const h=window.claude?.hot;h?.snapshot?.(()=>({q:$('q').value,cat,pick,only}));
+ const start=s=>{if(s?.q)$('q').value=s.q;cat=s?.cat||'';pick=s?.pick||null;only=!!s?.only;route()};
+ h?.ready?h.ready(start):start({});
+}).catch(()=>{$('n').textContent='Archivio non caricato. Ricarica la pagina.'});
+}
+</script></body></html>

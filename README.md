@@ -1,1 +1,42 @@
-# sigle-tv
+# Archivio sigle TV italiane
+
+Un archivio consultabile delle sigle della televisione italiana: cartoni, telefilm e fiction, soap e telenovele, varietà, TV dei ragazzi. La pagina è un televisore degli anni Ottanta: i tasti dei canali sono le categorie.
+
+**Sito:** https://nouv84.github.io/sigle-tv/
+
+Si cerca per titolo e si sfoglia per cantante, autore, anno o programma. Ogni scheda riporta i crediti, la fonte e i link per ascoltare la sigla e trovarne il testo. I testi delle canzoni non sono riprodotti, perché protetti dal diritto d'autore.
+
+## File
+
+- `index.html`: tutta la pagina (HTML, CSS e JavaScript, senza compilazione)
+- `sigle.json`: i dati, una sigla per riga
+
+Per provarlo sul computer serve un piccolo server, perché la pagina carica `sigle.json`:
+
+```bash
+python3 -m http.server 8000
+```
+
+Poi apri http://localhost:8000.
+
+## Campi di `sigle.json`
+
+| Campo | Contenuto |
+|---|---|
+| `t` | titolo |
+| `p` | programma |
+| `y` | anno della canzone o della prima edizione |
+| `s`, `si` | interprete, come testo e come elenco |
+| `l`, `m` | autori del testo e della musica |
+| `j` | firma congiunta, quando la fonte non distingue i ruoli |
+| `au` | autori usati per l'indice |
+| `r` | arrangiamento |
+| `a`, `d` | disco, anno del disco |
+| `k` | note |
+| `c` | categoria: `c` cartoni, `t` telefilm e fiction, `v` varietà, `s` soap, `r` ragazzi ed eventi |
+| `f`, `u`, `w` | fonte della scheda |
+| `o` | titolo precedente, per non perdere le preferite |
+
+## Fonti
+
+I dati vengono soprattutto da Wikipedia (testi con licenza CC BY-SA 4.0), e poi da Discogs, dal catalogo SBN e da MusicBrainz. L'archivio non è completo: «non trovato» indica un dato cercato senza risultato.
