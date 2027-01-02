@@ -4,7 +4,7 @@
 <title>Archivio sigle TV italiane</title>
 <meta name="claude:search" content="Archivio consultabile delle sigle della televisione italiana: cartoni, telefilm, soap, varietà e TV dei ragazzi. Si cerca per titolo e si sfoglia per cantante, autore, anno o programma; ogni scheda riporta i crediti e i link per ascoltare la sigla e trovarne il testo. La pagina è un televisore a tubo anni Ottanta in plastica nera, con tasti dei canali e videoregistratore, e l’archivio scorre sullo schermo. Catalogo, database, discografia di sigle TV.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Red+Hat+Text:wght@400;600&display=swap">
-<style>
+<meta property="og:title" content="Archivio sigle TV italiane"><meta property="og:description" content="Chi la cantava? Chi l’ha scritta? Le sigle della TV italiana per cantante, autore, anno e programma."><style>
 body{color-scheme:dark;--bg:#0b1030;--ink:#f4f6ff;--soft:#a9b4e6;--line:#2c3670;--field:#1b2456;--hot:#ffe14a;margin:0;color:var(--ink);font:16px/1.5 "Red Hat Text",system-ui,sans-serif;overflow-x:clip;min-height:100vh;
 background:#8fd9cf url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22320%22 height=%22320%22%3E%3Crect width=%22320%22 height=%22320%22 fill=%22%238fd9cf%22/%3E%3Cpath d=%22M30 60l22-26 22 26 22-26 22 26%22 fill=%22none%22 stroke=%22%2317161c%22 stroke-width=%227%22/%3E%3Ccircle cx=%22232%22 cy=%2258%22 r=%2234%22 fill=%22%23ff7fa8%22/%3E%3Cpath d=%22M150 120l62 22-46 44z%22 fill=%22%23ffd93b%22/%3E%3Cpath d=%22M22 180h74v20H22z%22 fill=%22%233a5be0%22 transform=%22rotate%28-28 59 190%29%22/%3E%3Cpath d=%22M250 190a34 34 0 0 1 0 68z%22 fill=%22%2317161c%22/%3E%3Cpath d=%22M120 270c14-26 28 26 42 0s28 26 42 0%22 fill=%22none%22 stroke=%22%23f04a3a%22 stroke-width=%229%22 stroke-linecap=%22round%22/%3E%3Cg fill=%22%2317161c%22%3E%3Ccircle cx=%2240%22 cy=%22262%22 r=%225%22/%3E%3Ccircle cx=%2262%22 cy=%22262%22 r=%225%22/%3E%3Ccircle cx=%2240%22 cy=%22284%22 r=%225%22/%3E%3Ccircle cx=%2262%22 cy=%22284%22 r=%225%22/%3E%3Ccircle cx=%22292%22 cy=%22130%22 r=%225%22/%3E%3Ccircle cx=%22292%22 cy=%22152%22 r=%225%22/%3E%3C/g%3E%3C/svg%3E")}
 *{box-sizing:border-box;min-width:0}
@@ -61,7 +61,20 @@ dl{display:grid;grid-template-columns:130px minmax(0,1fr);gap:5px 14px;margin:0 
 dd button{border:0;background:none;padding:2px 0;margin-right:12px;text-decoration:underline;text-underline-offset:3px;font-weight:600;text-align:left}
 .go{display:flex;flex-wrap:wrap;gap:8px}
 .go a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:3px;background:#ffe14a;color:#15131c;font-weight:600;text-decoration:none}
-.go a+a{background:var(--field);color:var(--ink)}
+.go a+a,.go button,.sh{background:var(--field);color:var(--ink)}
+.go button,.sh{min-height:44px;padding:0 14px;border:0;border-radius:3px;font-weight:600}.go input,.lk{flex:1 1 100%;width:100%;min-height:44px;padding:0 10px;border:2px solid #5dff8a;border-radius:3px;background:#070b24;color:var(--ink);font-size:16px}
+#per,#pal{margin:6px 0 22px}#per h2,#pal h2{font-size:30px;line-height:1.15;margin:0 0 6px;color:#ffe14a;overflow-wrap:anywhere}#per p,#pal p{margin:0 0 12px;max-width:62ch}
+#per h3{font-size:16px;margin:0 0 4px}.gr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:20px 32px;margin:20px 0 18px}
+.gr li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line)}.gr button{min-height:44px;border:0;background:none;padding:4px 0;text-align:left;font-weight:600;overflow-wrap:anywhere}.gr button+button{flex:none;font-weight:400;color:#5de3ff;text-decoration:underline;text-underline-offset:3px}
+.gr summary{display:block;min-height:44px;padding:11px 0;color:var(--soft);font-weight:600}.gr summary:hover{color:var(--ink)}.gr details[open]>summary{display:none}
+.an{display:flex;align-items:flex-end;gap:2px;height:112px;max-width:620px;border-bottom:1px solid var(--line);margin-top:30px}
+.an button,.an span{flex:1 1 0;min-width:0;max-width:26px;height:100%;padding:0;border:0;background:none;display:flex;align-items:flex-end;justify-content:center;position:relative}
+.an i{display:block;width:100%;max-width:24px;border-radius:4px 4px 0 0;background:#16aecb}.an button:hover i,.an button:focus-visible i{background:#5de3ff}
+.an button::after{content:attr(data-t);position:absolute;bottom:100%;left:50%;transform:translateX(-50%);white-space:nowrap;background:#f4f6ff;color:#0b1030;font-size:14px;font-weight:600;padding:2px 8px;border-radius:3px;opacity:0;pointer-events:none}.an button.sx::after{left:0;transform:none}.an button.dx::after{left:auto;right:0;transform:none}
+.an button:hover::after,.an button:focus-visible::after{opacity:1;z-index:1}.ax{display:flex;justify-content:space-between;max-width:620px;font-size:14px;color:var(--soft)}
+.pc{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.pc label{font-weight:600}.pc select{margin-left:6px;font-size:18px}.pc select,.pc button{min-height:44px;padding:0 13px;border:0;border-radius:3px;background:var(--field);color:var(--ink);font-weight:600}.pc .nu{background:#ffe14a;color:#15131c}
+#list>.ora{display:flex;gap:12px;align-items:baseline;border-top:1px solid var(--line);padding:14px 0 0;color:var(--soft)}.ora b{font-size:26px;line-height:1;color:#5dff8a;font-weight:400}#list>.ora+li{border-top:0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .im{display:block;width:52px;height:52px;object-fit:cover;border-radius:3px;margin:3px 0 4px;background:var(--field)}.pr{object-fit:contain;background:#e9ecf7}
 .figs{display:flex;flex-wrap:wrap;gap:14px;margin:0 0 16px}figure{margin:0;width:220px;max-width:calc(50% - 7px)}figure img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:3px;background:var(--field)}figure .pr{object-fit:contain;background:#e9ecf7}figcaption{font-size:14px;line-height:1.35;margin-top:6px;overflow-wrap:anywhere}figcaption a{color:var(--soft)}
 .warn{color:var(--hot);font-weight:600}
@@ -95,7 +108,7 @@ summary i,summary .y{grid-row:1/3}summary>*{grid-column:3}summary i{grid-column:
 summary strong{font-size:19px}summary small{font-size:16px;line-height:1.35;display:block}summary>span:nth-child(4){font-size:16px;line-height:1.4}
 .card{display:flex;flex-direction:column-reverse;padding:6px 0 22px;font-size:17px;margin-right:-48px}
 dl{display:block;margin:8px 0 0}.figs{margin:16px 0 0}dt{font-size:15px;margin-top:10px}dd{line-height:1.45}dd button{min-height:36px;padding:4px 0}
-.go{display:grid;grid-template-columns:1fr 1fr}.go a{justify-content:center;min-height:50px}.go a:first-child{grid-column:1/-1}
+.go{display:grid;grid-template-columns:1fr 1fr}.go a,.go button{justify-content:center;min-height:50px}.go a:first-child,.go>:last-child:nth-child(even),.go input{grid-column:1/-1}
 #idx{columns:1}#idx button{min-height:52px;font-size:17px;align-items:center}
 #more{width:100%;min-height:52px}
 #floor{padding:26px 16px}}
@@ -113,7 +126,7 @@ dl{display:block;margin:8px 0 0}.figs{margin:16px 0 0}dt{font-size:15px;margin-t
 <select id="sort" aria-label="Ordina"><option value="y">Dalla più vecchia</option><option value="-y">Dalla più recente</option><option value="t">Titolo A–Z</option></select></div>
 </div>
 <div id="filt" role="group" aria-label="Filtri attivi" hidden></div>
-<main><ul id="list"></ul><ul id="idx" hidden></ul><button id="more" hidden>Mostra altre</button></main>
+<main><section id="per" aria-label="Scheda della persona" hidden></section><section id="pal" aria-label="Palinsesto" hidden></section><p id="msg" class="vh" role="status"></p><ul id="list"></ul><ul id="idx" hidden></ul><button id="more" hidden>Mostra altre</button></main>
 </div><div id="off" hidden></div></div></div>
 <div id="pan"><div id="led" class="pt" aria-hidden="true">1</div>
 <div id="bars" role="group" aria-label="Canali"></div>
@@ -132,10 +145,14 @@ const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#
 const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const CAT=[['','Tutte'],['c','Cartoni'],['t','Telefilm e fiction'],['v','Varietà e programmi'],['s','Soap e telenovele'],['r','Ragazzi ed eventi']];
 const bar=c=>'b'+CAT.findIndex(x=>x[0]===c);
-const VIEW=[['sigle','<b>Tutte le </b>sigle'],['cantanti','<b>Per </b>cantante'],['autori','<b>Per </b>autore'],['anni','<b>Per </b>anno'],['programmi','<b>Per </b>programma']];
-const KEY={sigla:x=>[x.i],cantanti:x=>x.si||[],autori:x=>x.au||[],anni:x=>[x.y||'Anno non indicato'],programmi:x=>x.p?[x.p]:[]};
+const VIEW=[['sigle','<b>Tutte le </b>sigle'],['palinsesto','Palinsesto'],['cantanti','<b>Per </b>cantante'],['autori','<b>Per </b>autore'],['anni','<b>Per </b>anno'],['programmi','<b>Per </b>programma']];
+const KEY={sigla:x=>[x.sl],cantanti:x=>x.si||[],autori:x=>x.au||[],anni:x=>[x.y||'Anno non indicato'],programmi:x=>x.p?[x.p]:[]};
 const SRC={c:"Wikipedia|https://it.wikipedia.org/wiki/Brani_musicali_di_Cristina_D%27Avena",v:"Wikipedia|https://it.wikipedia.org/wiki/Brani_musicali_di_Giorgio_Vanni",s:"Wikipedia|https://it.wikipedia.org/wiki/Superobots"};
 const wp=u=>'Wikipedia'+(u[0]==='e'?' (in inglese)':'')+'|https://'+u.slice(0,2)+'.wikipedia.org/wiki/'+encodeURIComponent(u.slice(3).replace(/ /g,'_')).replace(/'/g,'%27');
+const SITO='https://nouv84.github.io/sigle-tv/',slug=s=>norm(s).replace(/ /g,'-');
+// ORE: ora, fascia, canali ammessi
+const ORE=[['17:00','La TV dei ragazzi','cr'],['18:00','Cartoni animati','c'],['19:00','Telefilm','t'],['19:45','Soap e telenovele','s'],['20:30','Prima serata','v'],['21:40','Telefilm','t'],['22:40','Seconda serata','vs'],['23:30','Buonanotte','vtscr']];
+let NOMI={},ANNI=[],anno=1983,seme=1,con=null;
 let D=[],cat='',view='sigle',pick=null,only=false,max=60,fav=new Set();
 try{fav=new Set(JSON.parse(localStorage.getItem('sigle-fav')||'[]'))}catch{}
 const mq=matchMedia('(max-width:700px),(max-height:500px)');
@@ -156,63 +173,110 @@ function card(x){
  const src=x.f==='r'?x.w.map((u,i,w)=>{const n=w.slice(0,i+1).filter(v=>sito(v)===sito(u)).length;return `<a href="${esc(u)}" target="_blank" rel="noopener">${sito(u)}${n>1?' '+n:''}</a>`}).join(', ')+(x.v?'. <span class="warn">Da ricontrollare su Discogs</span>':''):x.f==='w'?(([a,b])=>`<a href="${b}">${a}</a>`)((SRC[x.u]||wp(x.u)).split('|')):x.f==='b'?'Titolo e interprete da raccolte su MusicBrainz. <span class="warn">Altri dati da verificare</span>':'<span class="warn">Da verificare</span>';
  const r=(a,b)=>b?`<dt>${a}</dt><dd>${b}</dd>`:'';
  return `<div class="card"><dl>${r('Programma',x.p&&links('programmi',[x.p]))}${r('Cantata da',x.si?.length?links('cantanti',x.si):esc(x.s||''))}${x.j?r('Testo e musica',esc(x.j)+'<br><small class="q">'+(/[,]| e /.test(x.j)?'Firma congiunta: la fonte non distingue i ruoli':'La fonte non distingue tra testo e musica')+'</small>'):r('Testo di',esc(x.l||'Non indicato'))+r('Musica di',esc(x.m||'Non indicato'))}${r('Arrangiamento',x.r&&esc(x.r))}${r('Autori',x.au&&links('autori',x.au))}${r('Anno',x.y&&links('anni',[x.y]))}${r('Anno del disco',x.d&&esc(x.d))}${r('Disco',x.a&&esc(x.a))}${r('Note',x.k&&esc(x.k))}${r('Fonte',src)}</dl>${figs(x)}
- <div class="go"><a href="https://www.youtube.com/results?search_query=${e(q+' sigla')}" target="_blank" rel="noopener">Ascolta su YouTube</a>${strum?'':`<a href="https://www.google.com/search?q=${e('"'+x.t+'" '+who+' testo sigla')}" target="_blank" rel="noopener">Trova il testo</a><a href="https://genius.com/search?q=${e(q)}" target="_blank" rel="noopener">Cerca su Genius</a>`}</div></div>`}
+ <div class="go"><a href="https://www.youtube.com/results?search_query=${e(q+' sigla')}" target="_blank" rel="noopener">Ascolta su YouTube</a>${strum?'':`<a href="https://www.google.com/search?q=${e('"'+x.t+'" '+who+' testo sigla')}" target="_blank" rel="noopener">Trova il testo</a><a href="https://genius.com/search?q=${e(q)}" target="_blank" rel="noopener">Cerca su Genius</a>`}${x.ic?`<a href="https://www.deezer.com/track/${x.ic[1]}" target="_blank" rel="noopener">Ascolta su Deezer</a>`:''}<button data-sh="sigla/${x.sl}" data-t="${esc(x.t)}">Condividi</button></div></div>`}
 const li=x=>`<li><details data-i="${x.i}"><summary><i class="${bar(x.c)}"></i><span class="y pt">${mini(x)}${x.y||(x.ic||x.ip?'':'–')}</span><span><strong>${esc(x.t)}</strong>${x.p&&norm(x.p)!==norm(x.t)?`<small>${esc(x.p)}</small>`:''}</span><span>${esc(x.s||'')}</span><span class="q">${esc((x.au||[]).join(', '))}</span></summary></details><button class="star" data-s="${x.i}" aria-pressed="${fav.has(x.id)}" aria-label="Preferita: ${esc(x.t)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L12 17.2 6.4 20.3 7.600 14 3 9.600l6.300-.8z"/></svg></button></li>`;
-const FIL=()=>[$('q').value.trim()&&['q','Ricerca: '+$('q').value.trim()],cat&&['cat',CAT.find(x=>x[0]===cat)[1]],pick&&['pick',pick[0]==='sigla'?D[pick[1]].t:pick[1]],only&&['only','Preferite']].filter(Boolean);
-const via=k=>{if(!k||k==='q')$('q').value='';if(!k||k==='cat')cat='';if(!k||k==='pick')pick=null;if(!k||k==='only')only=false;max=60};
+// link di una sigla, di una persona, di un anno o di una serata
+const ind=()=>view==='palinsesto'?`palinsesto/${anno}/${seme}`:view==='sigle'&&pick?pick[0]==='sigla'?'sigla/'+pick[1]:pick[0]+'/'+NOMI[pick[0]].a.get(pick[1]):view;
+const leggi=()=>{const [v,...z]=location.hash.slice(1).split('/'),k=z.join('/');via();view='sigle';
+ if(v==='sigla'&&k){const x=D.find(x=>x.sl===k)||D.find(x=>x.sl.startsWith(k+'/'))||D.find(x=>x.sl.split('/')[0]===z[0]);if(x)pick=['sigla',x.sl];else $('q').value=z[0].replace(/-/g,' ')}
+ else if(v==='palinsesto'){view=v;if(ANNI.includes(+z[0]))anno=+z[0];if(+z[1]>0)seme=Math.floor(+z[1])||1}
+ else if(NOMI[v]&&k){const n=NOMI[v].s.get(k);if(n)pick=[v,n];else $('q').value=k.replace(/-/g,' ')}
+ else if(VIEW.some(y=>y[0]===v))view=v};
+const condividi=async(b,via,t)=>{const url=SITO+'#'+via,dice=m=>{const o=b.dataset.o||=b.textContent;b.textContent=m;$('msg').textContent=m;setTimeout(()=>{b.textContent=o;$('msg').textContent=''},2500)};
+ if(navigator.share&&matchMedia('(pointer:coarse)').matches)try{return await navigator.share({title:t,url})}catch(e){if(e.name==='AbortError')return}
+ try{await navigator.clipboard.writeText(url);dice('Link copiato')}catch{let i=b.parentNode.querySelector('.lk');if(!i){i=document.createElement('input');i.className='lk';i.readOnly=true;i.setAttribute('aria-label','Link da copiare');b.parentNode.append(i)}i.value=url;i.focus();i.select()}};
+const lista=s=>(s||'').split(', '),quante=n=>n===1?'1 sigla':n+' sigle';
+function persona(){
+ const [v,k]=pick,A=D.filter(x=>(x.au||[]).includes(k)),I=D.filter(x=>(x.si||[]).includes(k)),M=v==='autori'?A:I,altre=v==='autori'?I:A;
+ if(A.length+I.length<2)return '';
+ const T=A.filter(x=>lista(x.l).includes(k)).length,U=A.filter(x=>lista(x.m).includes(k)).length,J=A.filter(x=>!lista(x.l).includes(k)&&!lista(x.m).includes(k)).length;
+ const ruoli=[T&&`il testo in ${T}`,U&&`la musica in ${U}`,J&&`senza ruolo distinto in ${J}`].filter(Boolean).join(', ');
+ const Y=M.map(x=>x.y).filter(Boolean),a=Math.min(...Y),z=Math.max(...Y),c={};for(const y of Y)c[y]=(c[y]||0)+1;
+ const p=z-a>(mq.matches?28:60)?5:1,da=p>1?a-a%p:a,G=[];if(Y.length)for(let y=da;y<=z;y+=p){let n=0;for(let i=y;i<y+p;i++)n+=c[i]||0;G.push([y,n])}
+ const max=Math.max(...G.map(g=>g[1])),top=G.filter(g=>g[1]===max),nome=y=>p>1?y+'–'+(y+p-1):String(y),senza=M.length-Y.length;
+ let h=`<h2 class="pt">${esc(k)}</h2><p>${v==='autori'?`Firma ${quante(A.length)}${ruoli?': '+ruoli:''}.`:`Canta ${quante(I.length)}.`}${Y.length?a===z?` ${Y.length>1?'Tutte del':'Anno:'} ${a}.`:` Dal ${a} al ${z}${top.length===1&&max>1?`, soprattutto ${p>1?'negli anni':'nel'} ${nome(top[0][0])} (${max})`:''}.`:''}${senza?` ${senza} senza anno.`:''}</p>`;
+ if(new Set(Y).size>2)h+=`<h3>Sigle per ${p>1?'quinquennio':'anno'}</h3><div class="an">${G.map(([y,n],i)=>n?`<button data-con="anni" data-k="${nome(y)}" data-t="${nome(y)}: ${n}" aria-label="${nome(y)}: ${quante(n)}"${i<3?' class="sx"':i>G.length-4?' class="dx"':''}><i style="height:${Math.max(4,n/max*100)}%"></i></button>`:'<span></span>').join('')}</div><div class="ax" style="max-width:${Math.min(620,G.length*28)}px"><span>${nome(da)}</span><span>${nome(G.at(-1)[0])}</span></div>`;
+ const gr={};const metti=(g,n)=>{const o=gr[n]||={t:0};o.t++;o[g]=(o[g]||0)+1};const canta={};
+ for(const x of M){for(const o of x.au||[])if(o!==k)metti(v!=='autori'?'Autori delle sue sigle':!x.j&&lista(x.l).includes(k)&&lista(x.m).includes(o)?'Compositori':!x.j&&lista(x.m).includes(k)&&lista(x.l).includes(o)?'Autori dei testi':'Firme condivise',o);
+  for(const o of x.si||[])if(o!==k)canta[o]=(canta[o]||0)+1}
+ const B={};for(const [n,o] of Object.entries(gr)){const g=Object.keys(o).filter(q=>q!=='t').sort((p,q)=>o[q]-o[p])[0];(B[g]||=[]).push([n,o.t])}
+ const riga=q=>([n,t])=>`<li><button data-v="${q}" data-k="${esc(n)}">${esc(n)}</button><button data-con="${q}" data-k="${esc(n)}" aria-label="${quante(t)} con ${esc(n)}">${quante(t)}</button></li>`;
+ const blocco=(t,L,q)=>{if(!L?.length)return '';L.sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'it'));const R=L.map(riga(q)),n=Math.min(L.length,20);return `<div><h3>${t}</h3><ul>${R.slice(0,L.length===5?5:4).join('')}</ul>${L.length>5?`<details><summary>Mostra altri ${n-4}${L.length>20?` (su ${L.length-4})`:''}</summary><ul>${R.slice(4,20).join('')}</ul></details>`:''}</div>`};
+ const g=['Compositori','Autori dei testi','Firme condivise','Autori delle sue sigle'].map(t=>blocco(t,B[t],'autori')).join('')+blocco(v==='autori'?'Interpreti':'Canta con',Object.entries(canta),'cantanti');
+ const vuote=v==='cantanti'?M.filter(x=>!x.au).length:0;
+ return h+(g&&`<div class="gr">${g}</div>`)+(vuote?`<p class="q">In ${vuote===1?'1 sigla':vuote+' sigle'} gli autori mancano ancora.</p>`:'')+`<div class="pc">${altre.length?`<button data-v="${v==='autori'?'cantanti':'autori'}" data-k="${esc(k)}">${v==='autori'?'Vedi le sigle che canta':'Vedi le sigle che firma'} (${altre.length})</button>`:''}<button data-sh="${ind()}" data-t="${esc(k)}">Condividi la pagina</button></div>`}
+function serata(){
+ let z=(anno*7919+seme*104729)>>>0;const caso=()=>{z=z+0x6D2B79F5>>>0;let t=Math.imul(z^z>>>15,1|z);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+ const L=D.filter(x=>x.y===anno).map(x=>[caso()+(x.ic||x.ip?.35:0)+(x.p?.2:0),x]).sort((a,b)=>b[0]-a[0]).map(q=>q[1]),usati=new Set(),out=[];
+ const prendi=f=>{const i=L.findIndex(x=>f(x)&&!usati.has(x.p||x.t));if(i<0)return null;const [x]=L.splice(i,1);usati.add(x.p||x.t);return x};
+ const S=ORE.map(o=>prendi(x=>o[2].includes(x.c)));
+ ORE.forEach((o,i)=>{const x=S[i]||prendi(()=>true);if(x)out.push([o[0],o[2].includes(x.c)?o[1]:CAT.find(c=>c[0]===x.c)[1],x])});return out}
+const FIL=()=>[$('q').value.trim()&&['q','Ricerca: '+$('q').value.trim()],cat&&['cat',CAT.find(x=>x[0]===cat)[1]],pick&&['pick',pick[0]==='sigla'?(D.find(x=>x.sl===pick[1])||{t:'Sigla'}).t:pick[1]],con&&['con',(con[0]==='anni'?'Anni: ':'Con ')+con[1]],only&&['only','Preferite']].filter(Boolean);
+const via=k=>{if(!k||k==='q')$('q').value='';if(!k||k==='cat')cat='';if(!k||k==='pick')pick=con=null;if(k==='con')con=null;if(!k||k==='only')only=false;max=60};
 // ogni scelta diventa un passo della cronologia: Indietro la annulla
-const stato=()=>({view,cat,pick,only,q:$('q').value,max});
+const stato=()=>({view,cat,pick,con,anno,seme,only,q:$('q').value,max});
 const alto=()=>mq.matches?scrollY:$('view').scrollTop,vai=y=>mq.matches?scrollTo(0,y):$('view').scrollTo(0,y);
-const salva=(nuovo,y)=>{try{history[nuovo?'pushState':'replaceState']({...stato(),y},'','#'+view)}catch{}};
+const salva=(nuovo,y)=>{try{history[nuovo?'pushState':'replaceState']({...stato(),y},'','#'+ind())}catch{}};
 const passo=(f,su0=true)=>{salva(false,alto());f();draw();if(su0)su();salva(true,alto())};
 function draw(){
- const B=base(),P=pick?B.filter(x=>KEY[pick[0]](x).some(k=>String(k)===pick[1])):B;
+ const B=base(),P0=pick?B.filter(x=>KEY[pick[0]](x).some(k=>String(k)===pick[1])):B;
+ const P=!con?P0:con[0]==='anni'?P0.filter(x=>{const [a,z=a]=con[1].split('–');return x.y>=+a&&x.y<=+z}):P0.filter(x=>KEY[con[0]](x).includes(con[1]));
  $('bars').innerHTML=CAT.map(([c,l],i)=>`<button class="b${i}" data-c="${c}" aria-pressed="${c===cat}"><span>${l}</span><span>${P.filter(x=>!c||x.c===c).length}</span></button>`).join('');
  const ci=CAT.findIndex(x=>x[0]===cat);$('led').textContent=ci+1;$('ch').textContent='CH '+(ci+1)+' '+CAT[ci][1];
  $('nav').innerHTML=VIEW.map(([v,l])=>`<button data-go="${v}"${v===view?' aria-current="page"':''}>${l}</button>`).join('');
  for(const r of [$('nav'),$('bars')]){const a=r.querySelector('[aria-current],[aria-pressed=true]');if(a&&mq.matches)r.scrollLeft=a.offsetLeft-r.offsetLeft-48}
- let R=P.filter(x=>!cat||x.c===cat);const list=view==='sigle';
- $('list').hidden=list?false:true;$('idx').hidden=list;$('sort').hidden=!list;
+ let R=P.filter(x=>!cat||x.c===cat);const pal=view==='palinsesto',list=view==='sigle'||pal;
+ $('list').hidden=list?false:true;$('idx').hidden=list;$('sort').hidden=!list||pal;
+ const io=view==='sigle'&&pick&&/^(autori|cantanti)$/.test(pick[0])&&!con&&!$('q').value.trim()?persona():'';$('per').hidden=!io;$('per').innerHTML=io;$('pal').hidden=!pal;
  const A=FIL();$('filt').hidden=!A.length;$('filt').innerHTML='<button data-via="">Mostra tutte</button>'+A.map(([k,l])=>`<button data-via="${k}" aria-label="Togli il filtro ${esc(l)}">${esc(l)} ×</button>`).join('');
  $('fav').setAttribute('aria-pressed',only);
- if(list){
+ if(pal){const S=serata();$('n').textContent='Serata del '+anno;$('more').hidden=true;
+  $('pal').innerHTML=`<p>Serata immaginaria: le sigle sono del ${anno}, gli orari li inventa la TV.</p><div class="pc"><label>Anno<select id="anno">${ANNI.map(y=>`<option${y===anno?' selected':''}>${y}</option>`).join('')}</select></label><button class="nu" id="nuova">Cambia serata</button><button data-sh="${ind()}" data-t="Una serata di sigle del ${anno}">Condividi la serata</button></div>`;
+  $('list').innerHTML=S.map(([o,f,x])=>`<li class="ora"><b class="pt">${o}</b>${f}</li>`+li(x)).join('');
+ }else if(list){
   const s=$('sort').value,t=(a,b)=>a.t.localeCompare(b.t,'it');
   R.sort(s==='t'?t:(a,b)=>(!a.y-!b.y)||(s==='y'?a.y-b.y:b.y-a.y)||t(a,b));
   $('n').textContent=(R.length===1?'1 sigla':R.length+' sigle')+(A.length?' su '+D.length:'');
   $('list').innerHTML=R.slice(0,max).map(li).join('')||`<li><p>${only&&!fav.size?'Non hai ancora preferite: tocca la stella accanto a una sigla.':'Nessuna sigla trovata. Prova una sola parola, oppure tocca «Mostra tutte».'}</p></li>`;
   $('more').hidden=R.length<=max;
+  if(pick?.[0]==='sigla'){const d=$('list').querySelector('details');if(d)d.open=true}
  }else{
   const m=new Map();for(const x of R)for(const k of KEY[view](x))m.set(k,(m.get(k)||0)+1);
   const a=[...m].sort(view==='anni'||view==='programmi'?(p,q)=>String(p[0]).localeCompare(String(q[0]),'it',{numeric:true}):(p,q)=>q[1]-p[1]||p[0].localeCompare(q[0],'it'));
   $('n').textContent=a.length+' '+(a.length===1?{cantanti:'interprete',autori:'autore',anni:'anno',programmi:'programma'}:{cantanti:'interpreti',autori:'autori',anni:'anni',programmi:'programmi'})[view];
   $('idx').innerHTML=a.map(([k,n])=>`<li><button data-v="${view}" data-k="${esc(k)}">${esc(k)}<span>${n}</span></button></li>`).join('');$('more').hidden=true;
  }}
-const vista=()=>{const h=location.hash.slice(1);return VIEW.some(v=>v[0]===h)?h:'sigle'};
-addEventListener('popstate',e=>{const t=e.state;if(t){({view,cat,pick,only,max}=t);$('q').value=t.q}else{via();view=vista()}draw();vai(t?.y||0)});
+addEventListener('popstate',e=>{const t=e.state;if(t){({view,cat,pick,only,max,con=null,anno=1983,seme=1}=t);$('q').value=t.q}else if(D.length)leggi();draw();if(!t)salva(false,0);vai(t?.y||0)});
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;const d=b.dataset;
  if('via' in d){passo(()=>via(d.via));($('filt').hidden?$('view'):$('filt').firstChild).focus({preventScroll:true})}
- else if('c' in d){passo(()=>{cat=cat===d.c?'':d.c;max=60},false);$('bars').querySelector(`[data-c="${d.c}"]`).focus({preventScroll:true})}
+ else if('c' in d){passo(()=>{if(view==='palinsesto')view='sigle';cat=cat===d.c?'':d.c;max=60},false);$('bars').querySelector(`[data-c="${d.c}"]`).focus({preventScroll:true})}
  else if(d.go)passo(()=>{const c=cat;via();view=d.go;if(view!=='sigle')cat=c},false);
+ else if(d.sh)condividi(b,d.sh,d.t);
+ else if(d.con)passo(()=>{con=[d.con,d.k];max=60});
+ else if(b.id==='nuova'){passo(()=>{seme=1+Math.floor(Math.random()*9999)},false);$('nuova').focus({preventScroll:true})}
  else if(d.v)passo(()=>{via();pick=[d.v,d.k];view='sigle'});
  else if(d.s){const x=D[d.s];fav.has(x.id)?fav.delete(x.id):fav.add(x.id);b.setAttribute('aria-pressed',fav.has(x.id));try{localStorage.setItem('sigle-fav',JSON.stringify([...fav]))}catch{}}
- else if(b.id==='kc'){passo(()=>{cat=CAT[(CAT.findIndex(x=>x[0]===cat)+1)%CAT.length][0];max=60},false);$('view').scrollTo(0,0)}
- else if(b.id==='kv'){const x=D[Math.floor(Math.random()*D.length)];if(!x)return;passo(()=>{via();pick=['sigla',String(x.i)];view='sigle'});
-  const d=document.querySelector(`details[data-i="${x.i}"]`);if(d){d.open=true;su()}}
+ else if(b.id==='kc'){passo(()=>{if(view==='palinsesto')view='sigle';cat=CAT[(CAT.findIndex(x=>x[0]===cat)+1)%CAT.length][0];max=60},false);$('view').scrollTo(0,0)}
+ else if(b.id==='kv'){const x=D[Math.floor(Math.random()*D.length)];if(!x)return;passo(()=>{via();pick=['sigla',x.sl];view='sigle'})}
  else if(b.id==='pw'){const off=$('off').hidden;$('off').hidden=!off;$('view').inert=off;b.textContent=off?'Accendi':'Spegni';b.setAttribute('aria-pressed',!off)}
- else if(b.id==='fav')passo(()=>{only=!only;max=60},false);
+ else if(b.id==='fav')passo(()=>{if(view==='palinsesto')view='sigle';only=!only;max=60},false);
  else if(b.id==='more'){max+=60;draw()}
 });
 $('list').addEventListener('toggle',e=>{const d=e.target;if(d.open&&!d.querySelector('.card'))d.insertAdjacentHTML('beforeend',card(D[d.dataset.i]));if(d.open)$('tape').textContent=D[d.dataset.i].t},true);
 document.addEventListener('error',e=>{if(e.target.tagName==='IMG')(e.target.closest('figure')||e.target).remove()},true);
-let scrive=false;$('q').addEventListener('input',()=>{max=60;if(!scrive){const t=history.state;if(t&&!t.q&&$('q').value)try{history.pushState(t,'','#'+view)}catch{}scrive=true}if(pick?.[0]==='sigla')pick=null;draw();salva(false,alto())});$('q').addEventListener('blur',()=>scrive=false);$('sort').addEventListener('change',draw);
+let scrive=false;$('q').addEventListener('input',()=>{max=60;if(!scrive){const t=history.state;if(t&&!t.q&&$('q').value)try{history.pushState(t,'','#'+ind())}catch{}scrive=true}if(pick?.[0]==='sigla')pick=null;if(view==='palinsesto')view='sigle';draw();salva(false,alto())});$('q').addEventListener('blur',()=>scrive=false);$('sort').addEventListener('change',draw);$('pal').addEventListener('change',e=>{if(e.target.id==='anno'){const y=+e.target.value;passo(()=>{anno=y;seme=1},false);$('anno').focus({preventScroll:true})}});
 const posto=()=>{if(mq.matches){if(!$('off').hidden)$('pw').click();$('nav').after($('bars'));$('fav').after($('kv'))}else{$('led').after($('bars'));$('knobs').append($('kv'))}};
-mq.addEventListener('change',posto);posto();
+mq.addEventListener('change',()=>{posto();if(D.length)draw()});posto();
 const clk=()=>$('clk').textContent=$('vclk').textContent=new Date().toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'});clk();setInterval(clk,15000);
 fetch('sigle.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
  D=j.map((x,i)=>({...x,i,id:id(x),h:norm([x.t,x.p,x.s,x.l,x.m,x.j,x.y,x.a,x.o,...(x.au||[])].filter(Boolean).join(' '))}));
- const h=window.claude?.hot;h?.snapshot?.(()=>({q:$('q').value,cat,pick,only}));
- const start=s=>{if(s?.q)$('q').value=s.q;cat=s?.cat||'';pick=s?.pick||null;only=!!s?.only;view=vista();draw();salva(false,0)};
+ const tp=x=>slug(x.t)+(x.p?'/'+slug(x.p):''),vis={};for(const x of D)vis[tp(x)]=(vis[tp(x)]||0)+1;
+ for(const x of D)x.sl=tp(x)+(vis[tp(x)]>1?(x.p?'':'/-')+'/'+(slug(x.s||'')||x.y||'-'):'');
+ for(const v of ['cantanti','autori','anni','programmi']){const a=new Map(),s=new Map();for(const k of [...new Set(D.flatMap(x=>KEY[v](x).map(String)))].sort()){let g=slug(k)||'-',i=2;while(s.has(g))g=slug(k)+'-'+i++;a.set(k,g);s.set(g,k)}NOMI[v]={a,s}}
+ const q={};for(const x of D)if(x.y)q[x.y]=(q[x.y]||0)+1;ANNI=Object.keys(q).map(Number).filter(y=>q[y]>=8).sort((a,b)=>a-b);
+ const h=window.claude?.hot;h?.snapshot?.(()=>({q:$('q').value,cat,pick,only,con}));
+ const start=s=>{const q=$('q').value;leggi();if(!pick&&view==='sigle'&&!$('q').value)$('q').value=s?.q||q;cat=s?.cat||'';if(s?.pick){pick=s.pick;con=s.con||null}only=!!s?.only;draw();salva(false,0)};
  h?.ready?h.ready(start):start({});
 }).catch(()=>{$('n').textContent='Archivio non caricato. Ricarica la pagina.'});
 }

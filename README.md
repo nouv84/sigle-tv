@@ -6,6 +6,10 @@ Un archivio consultabile delle sigle della televisione italiana: cartoni, telefi
 
 Si cerca per titolo e si sfoglia per cantante, autore, anno o programma. Ogni scheda riporta i crediti, la fonte e i link per ascoltare la sigla e trovarne il testo. I testi delle canzoni non sono riprodotti, perché protetti dal diritto d'autore.
 
+Autori e interpreti hanno una pagina con anni e collaborazioni. Il palinsesto compone una serata immaginaria con le sigle di un anno.
+
+Ogni pagina ha un suo indirizzo: `#sigla/titolo/programma`, `#autori/nome`, `#cantanti/nome`, `#anni/1983`, `#programmi/nome`, `#palinsesto/anno/numero`.
+
 ## File
 
 - `index.html`: tutta la pagina (HTML, CSS e JavaScript, senza compilazione)
