@@ -35,8 +35,8 @@ h1{font-size:clamp(32px,4.800vw,54px);line-height:1.05;margin:10px 0 8px;color:#
 #pw{min-height:46px;border:0;border-radius:2px;background:#d42a1c;color:#fff;font-weight:600;box-shadow:0 3px 0 #7c130a}
 #vcr{margin:0 auto;width:92%;background:linear-gradient(#3b3a41,#19181c);border-radius:0 0 6px 6px;box-shadow:inset 0 10px 0 -4px #0e0d11,0 0 0 2px #0e0d11;padding:20px clamp(12px,2vw,26px) 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;color:#c9cbd1;font-size:14px}
 #vcr>div{background:#0a090c;border:2px solid #55535c;border-radius:3px;min-height:50px;padding:6px 14px;display:flex;align-items:center}#vcr>div span{background:#f2efe6;color:#1d1b20;padding:3px 14px;border-left:14px solid #ff7fa8;border-right:14px solid #3a5be0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}#vclk{color:#4dff8a;font-size:32px;line-height:1}
-#floor{background:#17161c;color:#fff;border-top:10px solid #ff7fa8;padding:34px max(4vw,16px)}
-#floor>div{max-width:1240px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:28px}#floor h2{font-size:24px;line-height:1.2;margin:0 0 6px;color:#ffd93b}#floor p{margin:0;max-width:60ch}#floor a{color:#fff}
+#floor{background:#17161c;color:#fff;border-top:10px solid #ff7fa8;padding:18px max(4vw,16px)}
+#floor p{margin:0 auto 6px;max-width:1240px;font-size:14px;line-height:1.5}#floor a{color:#fff}
 .b0{--c:#77727f}.b1{--c:#e8b900}.b2{--c:#16aecb}.b3{--c:#23a852}.b4{--c:#d3264f}.b5{--c:#3f4de0}
 #tools{display:grid;gap:12px;margin-bottom:8px}
 #q{width:100%;height:50px;padding:0 14px;font-size:18px;border:2px solid #5dff8a;border-radius:3px;background:#070b24}#q::placeholder{color:var(--soft);opacity:1}
@@ -111,7 +111,7 @@ dl{display:block;margin:8px 0 0}.figs{margin:16px 0 0}dt{font-size:15px;margin-t
 .go{display:grid;grid-template-columns:1fr 1fr}.go a,.go button{justify-content:center;min-height:50px}.go a:first-child,.go>:last-child:nth-child(even),.go input{grid-column:1/-1}
 #idx{columns:1}#idx button{min-height:52px;font-size:17px;align-items:center}
 #more{width:100%;min-height:52px}
-#floor{padding:26px 16px}}
+#floor{padding:16px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation-duration:.01s!important}}
 </style></head><body>
 <div id="room">
@@ -133,12 +133,7 @@ dl{display:block;margin:8px 0 0}.figs{margin:16px 0 0}dt{font-size:15px;margin-t
 <div id="knobs"><button id="kc">Canale +</button><button id="kv">A caso</button></div>
 <div id="gr"></div><button id="pw" aria-pressed="true">Spegni</button></div>
 </div><div id="vcr"><div><span id="tape">Archivio sigle TV</span></div><b id="vclk" class="pt" aria-hidden="true">00:00</b></div></div>
-<footer id="floor"><div>
-<div><h2 class="pt">I testi</h2><p>I testi delle canzoni sono protetti dal diritto d’autore, quindi qui non vengono riprodotti. «Trova il testo» apre la ricerca già pronta per quella sigla.</p></div>
-<div><h2 class="pt">Da dove vengono i dati</h2><p>Gran parte delle schede viene da <a href="https://it.wikipedia.org/wiki/Brani_musicali_di_Cristina_D%27Avena">Wikipedia</a> (licenza CC BY-SA) e dalle raccolte catalogate su <a href="https://musicbrainz.org">MusicBrainz</a>; 234 sono state ricontrollate una per una su <a href="https://www.discogs.com">Discogs</a>, sul <a href="https://opac.sbn.it">catalogo SBN</a> o sulle voci dei singoli dischi. Più di 300 sigle, con autori e anni, vengono dalla <a href="https://tds.sigletv.net/">Tana delle Sigle</a>, l’archivio delle sigle italiane dei cartoni e dei telefilm: ogni scheda rimanda alla sua pagina. Le sigle dei cartoni più recenti vengono dagli articoli di <a href="https://radioanimati.it/category/news/">Radio Animati</a>; quelle di telenovelas, soap e molti telefilm dalle schede di <a href="https://www.antoniogenna.net/doppiaggio/doppiaggio.htm">AntonioGenna.net</a>. Dove leggi «non trovato» il dato è stato cercato senza risultato; gli anni «non confermati» non hanno ancora una fonte.</p></div>
-<div><h2 class="pt">Le immagini</h2><p>Le copertine arrivano da <a href="https://www.deezer.com">Deezer</a>: sono quelle dell’album o della raccolta in cui si trova la sigla, non sempre del 45 giri originale. Le immagini dei programmi vengono da Wikipedia. I diritti restano ai rispettivi titolari.</p></div>
-<div><h2 class="pt">Quanto è completo</h2><p>Non contiene tutte le sigle mai trasmesse. I cartoni Fininvest e Mediaset sono coperti a fondo; telefilm, soap e programmi sono una selezione. Per i telefilm e le soap stranieri trovi spesso il tema originale: dove la versione italiana era diversa, ed è documentata, c’è una scheda a parte. L’anno è quello della canzone o della prima edizione, non sempre della messa in onda in Italia.</p></div>
-</div></footer>
+<footer id="floor"><p>Dati da <a href="https://it.wikipedia.org/wiki/Brani_musicali_di_Cristina_D%27Avena">Wikipedia</a> (CC BY-SA), <a href="https://tds.sigletv.net/">Tana delle Sigle</a>, <a href="https://www.antoniogenna.net/doppiaggio/doppiaggio.htm">AntonioGenna.net</a>, <a href="https://radioanimati.it/category/news/">Radio Animati</a>, <a href="https://www.discogs.com">Discogs</a>, <a href="https://musicbrainz.org">MusicBrainz</a> e <a href="https://opac.sbn.it">SBN</a>: la fonte è in ogni scheda. Copertine da <a href="https://www.deezer.com">Deezer</a>, immagini dei programmi da Wikipedia.</p><p>I testi delle canzoni sono protetti dal diritto d’autore e non sono riprodotti.</p></footer>
 <script>
 {
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
