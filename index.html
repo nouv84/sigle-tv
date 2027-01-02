@@ -196,7 +196,7 @@ function schedaP(k){
  if(!SCH){if(!chiede){chiede=true;fetch('programmi.json').then(q=>q.ok?q.json():{}).catch(()=>({})).then(j=>{SCH=j;const e=$('sch');if(e&&pick?.[0]==='programmi')e.innerHTML=schedaP(pick[1])})}return ''}
  const x=SCH[k];if(!x)return '';
  const primi=/^(Conduzione|Interpreti|Genere|Fumetto di|Titolo originale)$/,R=L=>L.length?`<dl>${L.map(([a,b])=>`<dt>${a}</dt><dd>${nomeP(a,b)}</dd>`).join('')}</dl>`:'',A=x.d.filter(z=>primi.test(z[0])),B=x.d.filter(z=>!primi.test(z[0]));
- return R(A)+(B.length?`<details${mq.matches?'':' open'}><summary>Altri dati sul programma</summary>${R(B)}</details>`:'')+`<p class="fo">Dati sul programma da <a href="${/^Q\d+$/.test(x.w)?'https://www.wikidata.org/wiki/'+x.w:'https://it.wikipedia.org/wiki/'+encodeURIComponent(x.w.replace(/ /g,'_'))}" target="_blank" rel="noopener">${/^Q\d+$/.test(x.w)?'Wikidata':'Wikipedia'}</a></p>`}
+ return R(A)+(B.length?`<details${mq.matches?'':' open'}><summary>Altri dati sul programma</summary>${R(B)}</details>`:'')+`<p class="fo">Dati sul programma da <a href="${/^https:/.test(x.w)?esc(x.w):/^Q\d+$/.test(x.w)?'https://www.wikidata.org/wiki/'+x.w:'https://it.wikipedia.org/wiki/'+encodeURIComponent(x.w.replace(/ /g,'_'))}" target="_blank" rel="noopener">${/genna/.test(x.w)?'Il mondo dei doppiatori':/^https:.*Radiocorriere/.test(x.w)?'Radiocorriere TV, n. '+x.w.slice(-2)+' del '+x.w.slice(-7,-3):/^Q\d+$/.test(x.w)?'Wikidata':'Wikipedia'}</a></p>`}
 function programma(){
  const k=pick[1],M=D.filter(x=>x.p===k),f=M.find(x=>x.se)?.se,L={};if(f)for(const x of D)if(x.se===f&&x.p!==k){const o=L[x.p]||={n:0,y:9999};o.n++;o.y=Math.min(o.y,x.y||9999)}
  const S=Object.entries(L).sort((a,b)=>a[1].y-b[1].y||a[0].localeCompare(b[0],'it',{numeric:true}));if(!M.length)return '';
