@@ -49,6 +49,6 @@ Non sono copiate qui: la pagina le carica da Deezer (copertine) e da Wikipedia (
 
 ## Fonti
 
-Le sigle originali giapponesi dei cartoni andati in onda sulle TV italiane, e la rete e la data della messa in onda in Italia di cartoni, telefilm e soap, vengono dalle voci di Wikipedia in italiano; una parte degli autori e degli anni viene da [Wikidata](https://www.wikidata.org) (CC0).
+Le sigle originali giapponesi dei cartoni andati in onda sulle TV italiane, e la rete e la data della messa in onda in Italia di cartoni, telefilm, soap, varietà e programmi per ragazzi, vengono dalle voci di Wikipedia in italiano; una parte degli autori e degli anni viene da [Wikidata](https://www.wikidata.org) (CC0).
 
 I dati vengono soprattutto da Wikipedia (testi con licenza CC BY-SA 4.0), e poi da Discogs, dal catalogo SBN, da MusicBrainz e dai crediti che le etichette pubblicano su YouTube. Molte sigle dei cartoni, dei telefilm e dei programmi per ragazzi vengono dalla [Tana delle Sigle](https://tds.sigletv.net/), citata con un link in ogni scheda che ne riprende i crediti. Le sigle dei cartoni più recenti vengono dagli articoli di [Radio Animati](https://radioanimati.it/category/news/). Le sigle di telenovelas, soap opera e molti telefilm vengono dalle schede di [AntonioGenna.net](https://www.antoniogenna.net/doppiaggio/doppiaggio.htm). L'archivio non è completo: «non trovato» indica un dato cercato senza risultato.
