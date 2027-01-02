@@ -41,6 +41,7 @@ h1{font-size:clamp(32px,4.800vw,54px);line-height:1.05;margin:10px 0 8px;color:#
 #tools{display:grid;gap:12px;margin-bottom:8px}
 #q{width:100%;height:50px;padding:0 14px;font-size:18px;border:2px solid #5dff8a;border-radius:3px;background:#070b24}#q::placeholder{color:var(--soft);opacity:1}
 #nav b{font-weight:inherit}
+#casa{all:unset;cursor:pointer}#casa:focus-visible{outline:3px solid var(--hot);outline-offset:4px}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .row button,.row select,#more{min-height:44px;padding:0 13px;border:0;border-radius:3px;background:var(--field);font-weight:600}
 .row [aria-current=page]{background:#16aecb;color:#04121a}.row [aria-pressed=true]{background:var(--ink);color:var(--bg)}
@@ -97,8 +98,8 @@ h1{font-size:min(25px,6.6vw);margin:0 0 6px;white-space:nowrap}
 #tools{display:contents}
 #sq{position:sticky;top:0;z-index:1;margin:0 -16px;padding:8px 16px;background:var(--bg)}
 #nav,#bars{display:flex;flex-wrap:nowrap;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:5px 16px;scroll-padding-inline:48px}
-#nav>*,#bars>*{flex:none}#nav b{display:none}
-#nav button{padding:0 11px;background:none;border-bottom:3px solid var(--line);border-radius:0;color:var(--soft)}#nav button::first-letter{text-transform:uppercase}
+#nav>*,#bars>*{flex:none}#nav b{display:none}#nav{gap:2px;justify-content:space-between}
+#nav button{padding:0 min(8px,1.7vw);font-size:min(16px,4.1vw);background:none;border-bottom:3px solid var(--line);border-radius:0;color:var(--soft)}#nav button::first-letter{text-transform:uppercase}
 #nav [aria-current=page]{background:none;color:var(--ink);border-color:#5de3ff}
 #bars button{grid-template-columns:8px auto auto;min-height:44px;padding:0 12px 0 8px;font-size:15px;box-shadow:none;background:var(--field)}
 #bars [aria-pressed=true]{transform:none;background:#070b24}
@@ -118,7 +119,7 @@ dl{display:block;margin:8px 0 0}.figs{margin:16px 0 0}dt{font-size:15px;margin-t
 </style></head><body>
 <div id="room">
 <div id="set"><div id="bez"><div id="scr"><div id="view" tabindex="-1">
-<header><div id="osd" class="pt"><span id="ch"></span><span id="clk"></span></div><h1 class="pt">Archivio sigle TV italiane</h1>
+<header><div id="osd" class="pt"><span id="ch"></span><span id="clk"></span></div><h1 class="pt"><button id="casa" data-home="1" title="Torna alla home">Archivio sigle TV italiane</button></h1>
 <p>Chi la cantava? Chi l’ha scritta? Cerca una sigla, oppure sfoglia per cantante, autore, anno e programma. Da ogni scheda arrivi all’ascolto e al testo.</p></header>
 <div id="tools">
 <div id="sq"><input id="q" type="search" placeholder="Titolo, programma, cantante, autore" aria-label="Cerca nell’archivio" autocomplete="off"></div>
@@ -235,7 +236,7 @@ function draw(){
  let R=P.filter(x=>!cat||x.c===cat);const pal=view==='palinsesto',list=view==='sigle'||pal;
  $('list').hidden=list?false:true;$('idx').hidden=list;$('sort').hidden=!list||pal;
  const io=view==='sigle'&&pick&&/^(autori|cantanti|programmi)$/.test(pick[0])&&!con&&!$('q').value.trim()?pick[0]==='programmi'?programma():persona():'';$('sort').hidden=!list||pal||pick?.[0]==='programmi';{const [su1,giu='']=pick?.[0]==='programmi'?io.split('</p>\n'):[io];$('per').hidden=!su1;$('per').innerHTML=su1;$('sotto').hidden=!giu;$('sotto').innerHTML=giu}$('pal').hidden=!pal;
- const A=FIL();$('filt').hidden=!A.length;$('filt').innerHTML='<button data-via="">Mostra tutte</button>'+A.map(([k,l])=>`<button data-via="${k}" aria-label="Togli il filtro ${esc(l)}">${esc(l)} ×</button>`).join('');
+ const A=FIL();$('filt').hidden=!A.length&&view==='sigle';$('filt').innerHTML=(view==='sigle'?'':'<button data-home="1">Torna alla home</button>')+(A.length?'<button data-via="">Mostra tutte</button>':'')+A.map(([k,l])=>`<button data-via="${k}" aria-label="Togli il filtro ${esc(l)}">${esc(l)} ×</button>`).join('');
  $('fav').setAttribute('aria-pressed',only);$('lin').value=lin;$('da').value=arco?.[0]||'';$('al').value=arco&&arco[1]<9999?arco[1]:'';
  if(pal){const S=serata();$('n').textContent='Serata del '+anno;$('more').hidden=true;
   $('pal').innerHTML=`<p>Serata immaginaria: le sigle sono del ${anno}, gli orari li inventa la TV.</p><div class="pc"><label>Anno<select id="anno">${ANNI.map(y=>`<option${y===anno?' selected':''}>${y}</option>`).join('')}</select></label><button class="nu" id="nuova">Cambia serata</button><button data-sh="${ind()}" data-t="Una serata di sigle del ${anno}">Condividi la serata</button></div>`;
@@ -256,6 +257,7 @@ function draw(){
 addEventListener('popstate',e=>{const t=e.state;if(t){({view,cat,pick,only,max,con=null,arco=null,anno=1983,seme=1}=t);$('q').value=t.q}else if(D.length)leggi();draw();if(!t)salva(false,0);vai(t?.y||0)});
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.home){passo(()=>{via('');view='sigle'});$('scr').scrollTop=0;scrollTo(0,0);$('casa').focus({preventScroll:true});return}
  if('via' in d){passo(()=>via(d.via));($('filt').hidden?$('view'):$('filt').firstChild).focus({preventScroll:true})}
  else if('c' in d){passo(()=>{if(view==='palinsesto')view='sigle';cat=cat===d.c?'':d.c;max=60},false);$('bars').querySelector(`[data-c="${d.c}"]`).focus({preventScroll:true})}
  else if(d.go)passo(()=>{const c=cat,q=arco,l=lin;via();view=d.go;if(view!=='sigle'){cat=c;arco=q;lin=l}},false);
